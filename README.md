@@ -2,7 +2,7 @@
 
 Hands-on recap of the **AWS Transform custom** workshop (AWS Workshop Studio, organised by AWS User Group Trichy, December 2026). I used AI-agent-driven transformations to analyze a codebase, then upgraded three repositories in parallel with **AWS Batch on Fargate**.
 
-![cover](assets/creative_cover.png)
+![cover](assets/AWS_Article.png)
 
 ## What I did
 
